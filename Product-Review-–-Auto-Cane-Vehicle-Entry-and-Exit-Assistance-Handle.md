@@ -1,0 +1,3 @@
+If you find it tricky to get in and out of a vehicle, the auto cane may be of use to you. This simple product offers you a strong hand hold for pushing up on, or steadying yourself as you enter or exit a vehicle.
+Sedans and coupes are no friend of those with mobility issues. If you have back, knee, or hip arthritis or other ailments, this is a tool you should try. Our tester is a senior woman who takes very good care of herself but who can use a bit of assistance in some situations. Getting into and out of a car is one of her daily struggles. 
+[https://en.trangcongnghe.vn/product-review-auto-cane-vehicle-entry-and-exit-assistance-handle/](https://en.trangcongnghe.vn/product-review-auto-cane-vehicle-entry-and-exit-assistance-handle/)
